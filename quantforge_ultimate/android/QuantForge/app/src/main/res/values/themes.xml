@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.QuantForge" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/qf_background</item>
+        <item name="android:statusBarColor">@color/qf_background</item>
+        <item name="android:navigationBarColor">@color/qf_background</item>
+    </style>
+</resources>

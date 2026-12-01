@@ -1,0 +1,11 @@
+# Termux/Android (aarch64): numpy and cryptography come from `pkg install python-numpy python-cryptography`
+# (prebuilt), so they are NOT pinned here; the venv is created with --system-site-packages.
+# pydantic-core is built from source with the Termux `rust` package if no wheel is available.
+fastapi==0.115.6
+starlette==0.41.3
+uvicorn==0.32.1
+pydantic==2.10.4
+SQLAlchemy==2.0.36
+alembic==1.14.0
+httpx==0.28.1
+APScheduler==3.11.0

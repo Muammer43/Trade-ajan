@@ -1,0 +1,5 @@
+# Optional accelerators / adapters. The system works without every one of them.
+scipy==1.14.1        # exact t-distribution p-values (fallback: normal approximation)
+optuna==4.1.0        # TPE parameter search (fallback: random search + local refinement)
+ccxt==4.5.64         # extra crypto exchanges (fallback: built-in Binance public adapter)
+# Not used on purpose: pandas, scikit-learn, TensorFlow, PyTorch (heavy on Termux; numpy covers the needs).

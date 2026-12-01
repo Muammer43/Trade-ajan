@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">QuantForge</string>
+    <string name="channel_jobs">Backtest ve görevler</string>
+    <string name="channel_strategy">Strateji sonuçları</string>
+    <string name="channel_risk">Risk uyarıları</string>
+    <string name="channel_paper">Paper işlemler</string>
+    <string name="channel_system">Sistem ve bağlantı</string>
+</resources>

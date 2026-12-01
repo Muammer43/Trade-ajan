@@ -1,0 +1,15 @@
+backend/.env
+data/
+logs/
+*.pyc
+__pycache__/
+.pytest_cache/
+backend/.venv/
+android/QuantForge/.gradle/
+android/QuantForge/build/
+android/QuantForge/app/build/
+android/QuantForge/local.properties
+android/QuantForge/keystore.properties
+*.jks
+*.keystore
+dist/
